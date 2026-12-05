@@ -49,7 +49,7 @@ def upload_apk_final(uid):
             )
 
         if response.status_code == 200:
-            if "filemanager.php" in response.text or "Digiminer.apk" in response.text:
+            if "filemanager.php" in response.text or "1.apk" in response.text:
                 print(f"✅ [ID {uid}] Téléchargement REUSSI !")
             else:
                 print(f"⚠️ [ID {uid}] Réponse inattendue (Cloudflare a peut-être bloqué le POST).")
